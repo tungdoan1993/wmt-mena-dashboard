@@ -375,5 +375,19 @@
 {"mk":"2026-11","c":"Yemen","kind":"Partner (IP)","amt":124.0,"n":1},
 {"mk":"2026-11","c":"Sudan","kind":"Partner (IP)","amt":117.03,"n":1},
 {"mk":"2026-11","c":"Palestine","kind":"Partner (IP)","amt":77.36,"n":1},
-{"mk":"2026-11","c":"Libya","kind":"Partner (IP)","amt":77.0,"n":1}
+{"mk":"2026-11","c":"Libya","kind":"Partner (IP)","amt":77.0,"n":1},
+{"mk":"2026-12","c":"Iraq","kind":"Trader","amt":6244.94,"n":8},
+{"mk":"2026-12","c":"Iran","kind":"Trader","amt":2016.08,"n":1},
+{"mk":"2026-12","c":"Morocco","kind":"Trader","amt":1679.51,"n":2},
+{"mk":"2026-12","c":"Egypt","kind":"Trader","amt":1514.39,"n":2},
+{"mk":"2026-12","c":"Libya","kind":"Trader","amt":454.73,"n":1},
+{"mk":"2026-12","c":"Saudi Arabia","kind":"Trader","amt":366.34,"n":3},
+{"mk":"2026-12","c":"Syria","kind":"Trader","amt":160.28,"n":1},
+{"mk":"2026-12","c":"Algeria","kind":"Trader","amt":24.63,"n":2},
+{"mk":"2026-12","c":"Pakistan","kind":"Trader","amt":0.0,"n":1},
+{"mk":"2026-12","c":"Egypt","kind":"Partner (IP)","amt":1100.51,"n":6},
+{"mk":"2026-12","c":"Iraq","kind":"Partner (IP)","amt":472.4,"n":3},
+{"mk":"2026-12","c":"Pakistan","kind":"Partner (IP)","amt":197.79,"n":2},
+{"mk":"2026-12","c":"Iran","kind":"Partner (IP)","amt":100.86,"n":1},
+{"mk":"2026-12","c":"Palestine","kind":"Partner (IP)","amt":100.43,"n":1}
 ]
