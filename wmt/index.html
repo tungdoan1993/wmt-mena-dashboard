@@ -1,24 +1,19 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MENA Dashboard</title>
-<style>body{font:15px/1.5 system-ui,sans-serif;margin:40px;color:#444}</style>
-</head><body>
-<p id="s">Loading dashboard&hellip;</p>
-<script>
-/* Loader stub. The dashboard shell is the repo-root index.html.
-   This page pulls it in without navigating, so the URL stays /wmt/ or /wg/ and the
-   dashboard's own routing picks the product up from the path. A <base href="../">
-   is injected so assets/ and data/ resolve to the repo root.
-   Do not edit the dashboard here. */
-fetch('../index.html',{cache:'no-cache'})
-  .then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
-  .then(function(t){ t=t.replace(/<head>/i,'<head><base href="../">');
-    document.open(); document.write(t); document.close(); })
-  .catch(function(e){
-    document.getElementById('s').innerHTML =
-      'Could not load the dashboard (' + e.message + '). ' +
-      '<a href="../">Open the main dashboard</a>.';
-  });
-</script>
-</body></html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="WeMasterTrade / WeGolden CEO Executive Cockpit">
+<title>WMT MENA · CEO Executive Cockpit</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="/assets/format-Nvf3LtVm.js"></script>
+  <script type="module" crossorigin src="/assets/main-C3dbULyr.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-C51ACoVq.css">
+</head>
+<body>
+<div id="screen" class="screen"></div>
+<div id="overlay" class="overlay" hidden></div>
+<aside id="drawer" class="drawer" hidden aria-label="Drill-down"></aside>
+</body>
+</html>
