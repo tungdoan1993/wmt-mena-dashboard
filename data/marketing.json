@@ -17,7 +17,7 @@
   "2026-09": 45144,
   "2026-10": 65338.16,
   "2026-11": 80676,
-  "2026-12": 34796
+  "2026-12": 42729
  },
  "byCountry": {
   "2025-08": {
@@ -273,20 +273,20 @@
    "Ethiopia": 1496
   },
   "2026-12": {
-   "Egypt": 5514,
-   "Iraq": 5257,
-   "Morocco": 3648,
-   "Saudi Arabia": 2796,
-   "United Arab Emirates": 2344,
-   "Algeria": 2296,
-   "Kuwait": 2229,
-   "Jordan": 1893,
-   "Syria": 870,
-   "Qatar": 868,
-   "Palestine": 805,
-   "Pakistan": 4249,
-   "Nigeria": 1114,
-   "Ethiopia": 913
+   "Egypt": 7009,
+   "Iraq": 6333,
+   "Morocco": 4423,
+   "Saudi Arabia": 3481,
+   "United Arab Emirates": 2836,
+   "Algeria": 2890,
+   "Kuwait": 2859,
+   "Jordan": 2191,
+   "Syria": 1117,
+   "Qatar": 1025,
+   "Palestine": 905,
+   "Pakistan": 4934,
+   "Nigeria": 1464,
+   "Ethiopia": 1262
   }
  }
 }
